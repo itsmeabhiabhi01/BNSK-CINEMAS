@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BNSK CINEMA'S | Malayalam Movies, Web Series &amp; Short Films</title>
+  <meta
+    name="description"
+    content="BNSK CINEMA'S is a Malayalam production house creating high-quality movies, web series, and short films rooted in Kerala culture, mystery, and emotion. Featuring the new horror-mystery web series നിഗൂഢ ഗ്രാമം."
+  />
+
+  <!-- Google Fonts: Cinzel (Cinematic Display), Plus Jakarta Sans (Modern Body), Noto Sans Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Malayalam:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/bnsk-logo.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Misty Forest Atmospheric Layer -->
+  <div class="mist-overlay" aria-hidden="true"></div>
+
+  <!-- Sticky Top Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="BNSK CINEMA'S Home">
+        <img src="assets/bnsk-logo.jpg" alt="BNSK CINEMA'S Logo" class="nav-logo-img" />
+        <span class="logo-text">BNSK CINEMA'S</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="director.html" class="nav-link">Bindu Nair</a>
+        <a href="#latest-release" class="nav-link">Web Series</a>
+                <a href="#youtube-videos" class="nav-link">Short Films</a>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-gold btn-sm">Collaborate</a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section - Full Width 16:9 Fade Slider -->
+    <section class="hero-section" id="home" aria-label="Featured Releases Slider">
+      <div class="hero-slider" id="hero-slider">
+        <!-- Slide 1 (Studio Intro Video) -->
+        <article class="hero-slide active" data-slide="0">
+          <video
+            class="hero-img hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="Slide/image.png"
+          >
+            <source src="BNSK intro.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h1 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h1>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 (Main Character Poster) -->
+        <article class="hero-slide" data-slide="1">
+          <img
+            src="Slide/image copy.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Elderly woman with staff in dark forest"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide" data-slide="2">
+          <img
+            src="Slide/image copy 6.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Man running scared in moonlit forest"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4 -->
+        <article class="hero-slide" data-slide="3">
+          <img
+            src="Slide/image copy 5.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Man sitting on wooden chair with staff and rudraksha mala with ghosts behind"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 5 -->
+        <article class="hero-slide" data-slide="4">
+          <img
+            src="Slide/image copy 4.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Family of 4 scared inside vintage Ambassador car"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 6 -->
+        <article class="hero-slide" data-slide="5">
+          <img
+            src="Slide/image copy 3.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Man in black coat standing in front of vintage Ambassador car"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 7 -->
+        <article class="hero-slide" data-slide="6">
+          <img
+            src="Slide/image copy 2.png"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Woman in grey saree with shocked expression in misty forest"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 8 -->
+        <article class="hero-slide" data-slide="7">
+          <img
+            src="Slide/slide-8.jpg"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Forest guardian and burning book"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 9 -->
+        <article class="hero-slide" data-slide="8">
+          <img
+            src="Slide/slide-9.jpg"
+            alt="നിഗൂഢ ഗ്രാമം Poster - Elder woman in white saree with staff under twin moons"
+            class="hero-img"
+          />
+          <div class="hero-vignette"></div>
+          <div class="hero-overlay">
+            <span class="hero-brand">BNSK CINEMA'S</span>
+            <span class="hero-kicker">COMING SOON • NEW WEB SERIES</span>
+            <h2 class="hero-title ml-text">നിഗൂഢ ഗ്രാമം</h2>
+            <p class="hero-credit ml-text">തിരക്കഥ സംവിധാനം ബിന്ദു നായർ</p>
+            <div class="hero-buttons">
+              <a href="#latest-release" class="btn btn-gold">Explore Series</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Our Short Films</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slider Arrows -->
+        <button class="slider-arrow prev" id="slider-prev" type="button" aria-label="Previous slide">
+          &#10094;
+        </button>
+        <button class="slider-arrow next" id="slider-next" type="button" aria-label="Next slide">
+          &#10095;
+        </button>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Slide selector">
+          <button class="dot active" type="button" data-index="0" aria-label="Slide 1"></button>
+          <button class="dot" type="button" data-index="1" aria-label="Slide 2"></button>
+          <button class="dot" type="button" data-index="2" aria-label="Slide 3"></button>
+          <button class="dot" type="button" data-index="3" aria-label="Slide 4"></button>
+          <button class="dot" type="button" data-index="4" aria-label="Slide 5"></button>
+          <button class="dot" type="button" data-index="5" aria-label="Slide 6"></button>
+          <button class="dot" type="button" data-index="6" aria-label="Slide 7"></button>
+          <button class="dot" type="button" data-index="7" aria-label="Slide 8"></button>
+          <button class="dot" type="button" data-index="8" aria-label="Slide 9"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About BNSK CINEMA'S Section -->
+    <section class="section about-section reveal" id="about">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">ABOUT THE PRODUCTION HOUSE</span>
+          <h2 class="section-title">We Don't Just Make Films. <span class="text-gold">We Create Worlds.</span></h2>
+          <p class="section-lead">
+            BNSK CINEMA'S is a Malayalam production house creating high-quality movies, web series and short films
+            with strong stories, rooted in Kerala culture, mystery, emotion and family entertainment.
+          </p>
+        </div>
+
+        <div class="director-spotlight">
+          <div class="director-spotlight-left">
+            <img
+              src="Bindu Nair/Bindu Nair1.jpg"
+              alt="Bindu Nair — Director of BNSK CINEMA'S"
+              class="director-spotlight-thumb"
+            />
+            <div>
+              <span class="section-eyebrow" style="margin-bottom: 0.2rem;">DIRECTOR</span>
+              <h3>Bindu Nair <span class="ml-text" style="color: var(--moonlight); font-size: 0.95rem;">(ബിന്ദു നായർ)</span></h3>
+              <p>The creative force, writer, and director behind BNSK CINEMA'S and നിഗൂഢ ഗ്രാമം.</p>
+            </div>
+          </div>
+          <a href="director.html" class="btn btn-outline-gold">View Director Profile →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Latest Release - Featured Section -->
+    <section class="section featured-section reveal" id="latest-release">
+      <div class="container">
+        <div class="featured-card">
+          <div class="featured-media">
+            <span class="now-showing-badge">COMING SOON</span>
+            <img
+              src="Slide/image copy.png"
+              alt="നിഗൂഢ ഗ്രാമം Featured Poster"
+              class="featured-poster"
+            />
+          </div>
+
+          <div class="featured-content">
+            <span class="section-eyebrow">UPCOMING WEB SERIES</span>
+            <h2 class="featured-title ml-text">നിഗൂഢ ഗ്രാമം <span class="featured-sub">(Nigooda Gramam)</span></h2>
+            <p class="featured-description">
+              A mysterious village, two moons, an old house and secrets that should never wake up.
+              A horror-mystery web series coming soon to keep you awake.
+            </p>
+
+            <ul class="featured-meta">
+              <li><span>Genre</span><strong>Horror | Mystery | Thriller</strong></li>
+              <li><span>Director &amp; Writer</span><strong><a href="director.html" style="color: var(--gold);">Bindu Nair</a></strong></li>
+              <li><span>Production</span><strong>BNSK CINEMA'S</strong></li>
+              <li><span>Status</span><strong>Coming Soon (Malayalam)</strong></li>
+            </ul>
+
+            <div class="featured-actions">
+              <a href="#characters" class="btn btn-gold">Meet The Characters</a>
+              <a href="#youtube-videos" class="btn btn-outline-gold">Watch Short Films</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Meet The Characters Section -->
+    <section class="section characters-section reveal" id="characters">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">THE ENSEMBLE</span>
+            <h2 class="section-title">Meet The <span class="text-gold">Characters</span></h2>
+          </div>
+          <p class="section-hint">Scroll horizontally to explore the faces of നിഗൂഢ ഗ്രാമം</p>
+        </div>
+
+        <div class="characters-track">
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy 6.png" alt="The Running Man" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 01</span>
+              <h3>The Running Man</h3>
+              <p>Fleeing through the moonlit forest from an unseen terror that stalks the village.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy 5.png" alt="The Mysterious Man on Chair" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 02</span>
+              <h3>The Mysterious Man on Chair</h3>
+              <p>Guardian of ancient rituals, surrounded by shadows that never leave the forest.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy 4.png" alt="The Family in Car" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 03</span>
+              <h3>The Family in Car</h3>
+              <p>Trapped inside their vintage Ambassador as the misty woods close in around them.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy 3.png" alt="The Man in Black Coat" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 04</span>
+              <h3>The Man in Black Coat</h3>
+              <p>Every clue leads back to the old house—and the car that shouldn't still be running.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy 2.png" alt="The Shocked Woman" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 05</span>
+              <h3>The Shocked Woman</h3>
+              <p>Witness to what lurks beyond the stone ruins when night falls on the village.</p>
+            </div>
+          </article>
+
+          <article class="character-card">
+            <div class="character-img-wrap">
+              <img src="Slide/image copy.png" alt="The Keeper of the Woods" />
+            </div>
+            <div class="character-info">
+              <span class="character-role">Character 06</span>
+              <h3>The Keeper of the Woods</h3>
+              <p>She remembers the pact made decades ago—and warns no one to cross the threshold.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5b. Watch Our Short Films & Music Videos (Direct YouTube Embeds) -->
+    <section class="section youtube-section reveal" id="youtube-videos">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">STREAM NOW ON YOUTUBE</span>
+          <h2 class="section-title">Short Films &amp; <span class="text-gold">Music Videos</span></h2>
+          <p class="section-lead">
+            Watch all official short films, short movies, and music videos produced by BNSK CINEMA'S directly below.
+          </p>
+        </div>
+
+        <div class="youtube-grid">
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/OtUOpUYl6vQ?rel=0"
+                title="The Illusion of Death (മരണത്തിന്റെ മായ)"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Film • Use Headphones</span>
+              <h3 class="ml-text">The Illusion of Death (മരണത്തിന്റെ മായ)</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/v1TU_1Gp7M0?rel=0"
+                title="JADARAGNI (ജഠരാഗ്നി) Short Film"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Film</span>
+              <h3 class="ml-text">JADARAGNI (ജഠരാഗ്നി)</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/W9MmPsONFyE?rel=0"
+                title="Ichayyante Kunji New Song"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">New Song</span>
+              <h3>Ichayyante Kunji New Song</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/dPfvc_CEsqE?rel=0"
+                title="ഞാൻ വഴികാട്ടി / Njan Vazhikatty"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Movie • Wayanad Churam</span>
+              <h3 class="ml-text">ഞാൻ വഴികാട്ടി / Njan Vazhikatty</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/uu7j2ekmI6Q?rel=0"
+                title="ഇനി അല്പം മധുരം ആകാം"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Film</span>
+              <h3 class="ml-text">ഇനി അല്പം മധുരം ആകാം</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/PAkcLpuwZlk?rel=0"
+                title="ഞാൻ പ്രവാസി"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Film</span>
+              <h3 class="ml-text">ഞാൻ പ്രവാസി</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/roXtWehFFh8?rel=0"
+                title="ഒരു പൊതി"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Film</span>
+              <h3 class="ml-text">ഒരു പൊതി</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/WpfwjjqcRBc?rel=0"
+                title="ഒറ്റയാൻ (Short Movie)"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Short Movie • Inspirational</span>
+              <h3 class="ml-text">ഒറ്റയാൻ (This movie will inspire you)</h3>
+            </div>
+          </article>
+
+          <article class="yt-card">
+            <div class="yt-frame">
+              <iframe
+                src="https://www.youtube.com/embed/wzV6mQd2iXQ?rel=0"
+                title="ICHAYANTE KUNJI VIDEO SONG"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="yt-info">
+              <span class="yt-tag">Video Song</span>
+              <h3>ICHAYANTE KUNJI VIDEO SONG</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Coming Soon / Studio Showcase Section -->
+    <section class="section trailer-section reveal" id="coming-soon">
+      <div class="container">
+        <div class="trailer-backdrop">
+          <div class="section-header center">
+            <span class="section-eyebrow">UPCOMING PRODUCTION</span>
+            <h2 class="section-title ml-text">
+              New Web Series Coming Soon — <span class="text-gold">നിഗൂഢ ഗ്രാമം</span>
+            </h2>
+            <p class="section-lead">
+              Written and directed by Bindu Nair under the banner of BNSK CINEMA'S. Follow our official channels
+              for premiere dates, behind-the-scenes updates, and first-look releases.
+            </p>
+          </div>
+
+          <div class="coming-soon-banner">
+            <img
+              src="Slide/image.png"
+              alt="നിഗൂഢ ഗ്രാമം Coming Soon Banner"
+              class="video-thumb"
+            />
+            <div class="video-scrim"></div>
+            <div class="coming-soon-overlay">
+              <span class="coming-soon-pill">COMING SOON</span>
+              <h3 class="ml-text">നിഗൂഢ ഗ്രാമം</h3>
+              <p>A BNSK CINEMA'S Original Malayalam Web Series</p>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                Follow BNSK CINEMA'S on YouTube
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. News & Updates Section -->
+    <section class="section news-section reveal" id="news">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow">PRESS &amp; ANNOUNCEMENTS</span>
+          <h2 class="section-title">News &amp; <span class="text-gold">Updates</span></h2>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-img-wrap">
+              <img src="Slide/image.png" alt="നിഗൂഢ ഗ്രാമം First Look Released" />
+              <span class="news-tag">Web Series</span>
+            </div>
+            <div class="news-body">
+              <time datetime="2026-11-28">November 2026</time>
+              <h3 class="ml-text">നിഗൂഢ ഗ്രാമം First Look Released</h3>
+              <p>
+                BNSK CINEMA'S unveils haunting character posters for Bindu Nair's upcoming Malayalam
+                horror-mystery web series.
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-img-wrap">
+              <img src="Slide/image copy 2.png" alt="BNSK CINEMA'S Announces New Short Film" />
+              <span class="news-tag">Announcement</span>
+            </div>
+            <div class="news-body">
+              <time datetime="2026-11-18">November 2026</time>
+              <h3>BNSK CINEMA'S Announces New Short Film</h3>
+              <p>
+                Pre-production begins on our next atmospheric short film celebrating Kerala folklore and
+                suspenseful storytelling.
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-img-wrap">
+              <img src="Slide/image copy.png" alt="നിഗൂഢ ഗ്രാമം Coming Soon" />
+              <span class="news-tag">Coming Soon</span>
+            </div>
+            <div class="news-body">
+              <time datetime="2026-12-02">December 2026</time>
+              <h3>Trailer Launch Soon</h3>
+              <p>
+                Get ready for the official 4K trailer premiere of നിഗൂഢ ഗ്രാമം on BNSK CINEMA'S YouTube channel.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact / Footer -->
+    <footer class="footer-section" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="footer-logo-wrap">
+              <img src="assets/bnsk-logo.jpg" alt="BNSK CINEMA'S Logo" class="footer-logo-img" />
+              <span class="footer-logo">BNSK CINEMA'S</span>
+            </a>
+            <p class="footer-about">
+              A Malayalam movie production house crafting Movies, Web Series, and Short Films rooted in Kerala
+              culture, mystery, emotion, and unforgettable cinema.
+            </p>
+            <div class="social-links" aria-label="Social Media">
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="director.html">Bindu Nair (Director)</a></li>
+              <li><a href="#latest-release">Latest Release</a></li>
+              <li><a href="#characters">Characters</a></li>
+              <li><a href="#youtube-videos">Our Works</a></li>
+              <li><a href="#news">News</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-form-wrap">
+            <h3>Collaborate With Us</h3>
+            <form class="contact-form" id="contact-form">
+              <div class="form-row">
+                <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name" />
+                <input type="email" name="email" placeholder="Your Email" required aria-label="Your Email" />
+              </div>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Tell us about your project, casting inquiry, or collaboration..."
+                required
+                aria-label="Message"
+              ></textarea>
+              <button class="btn btn-gold" type="submit">Collaborate With Us</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 BNSK CINEMA'S. All Rights Reserved.</p>
+          <p class="footer-credit">Malayalam Movies • Web Series • Short Films</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Trailer Modal -->
+  <div class="modal" id="trailer-modal" role="dialog" aria-modal="true" aria-labelledby="trailer-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content trailer-modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close trailer modal">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">BNSK CINEMA'S PRESENTS</span>
+        <h3 id="trailer-modal-title" class="ml-text">നിഗൂഢ ഗ്രാമം — Official Trailer Preview</h3>
+      </div>
+      <div class="trailer-stage">
+        <img src="Slide/image.png" alt="നിഗൂഢ ഗ്രാമം Trailer Preview" />
+        <div class="trailer-stage-overlay">
+          <p class="trailer-badge">PREMIERING SOON</p>
+          <p class="trailer-note">
+            Official 4K Trailer will be embedded here upon YouTube premiere. Directed &amp; Written by Bindu Nair.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- YouTube Video Player Modal -->
+  <div class="modal" id="youtube-modal" role="dialog" aria-modal="true" aria-labelledby="youtube-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content trailer-modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close video player">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">BNSK CINEMA'S • NOW PLAYING</span>
+        <h3 id="youtube-modal-title" class="ml-text">Video Player</h3>
+      </div>
+      <div class="youtube-embed-wrap">
+        <iframe
+          id="youtube-iframe"
+          src=""
+          title="BNSK CINEMA'S YouTube Video Player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="youtube-modal-footer">
+        <a id="youtube-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
+          Open on YouTube ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content lightbox-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close image preview">&times;</button>
+      <img id="lightbox-img" src="" alt="Full size poster preview" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
