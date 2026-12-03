@@ -101,6 +101,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
+    if (heroSlider) {
+      const activeSlide = slides[currentSlide];
+      heroSlider.classList.toggle('is-video-slide', Boolean(activeSlide && activeSlide.querySelector('video')));
+    }
+
     dots.forEach((dot, i) => {
       dot.classList.toggle('active', i === currentSlide);
     });

@@ -376,6 +376,18 @@ a {
   max-height: 74vh;
   overflow: hidden;
   background: #02050b;
+  transition: aspect-ratio 0.35s ease;
+}
+
+.hero-slider.is-video-slide {
+  aspect-ratio: 16 / 9;
+  max-height: 82vh;
+}
+
+.hero-video {
+  object-fit: contain;
+  object-position: center;
+  background: #02050b;
 }
 
 .hero-slide {
@@ -2115,9 +2127,16 @@ a {
     background: #02050b;
   }
 
+  .hero-slider.is-video-slide {
+    aspect-ratio: 16 / 9;
+    min-height: 260px;
+    max-height: 62vh;
+  }
+
   .hero-video {
-    object-fit: cover;
+    object-fit: contain;
     object-position: center;
+    background: #02050b;
   }
 
   .hero-caption-bar {
