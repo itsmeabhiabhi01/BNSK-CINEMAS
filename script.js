@@ -15,17 +15,60 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   if (navToggle && navMenu) {
-    navToggle.addEventListener('click', () => {
+    const closeMenu = () => {
+      navMenu.classList.remove('open');
+      navToggle.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('menu-open');
+    };
+
+    navToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       const isOpen = navMenu.classList.toggle('open');
+      navToggle.classList.toggle('is-open', isOpen);
       navToggle.setAttribute('aria-expanded', String(isOpen));
+      document.body.classList.toggle('menu-open', isOpen);
     });
 
     navMenu.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        navMenu.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', closeMenu);
     });
+
+    document.addEventListener('click', (e) => {
+      if (navMenu.classList.contains('open') && !navMenu.contains(e.target) && !navToggle.contains(e.target)) {
+        closeMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+        closeMenu();
+      }
+    });
+  }
+
+  /* Active Nav Link Scrollspy */
+  const sectionLinks = Array.from(document.querySelectorAll('.nav-menu a[href^="#"]'));
+  if (sectionLinks.length && 'IntersectionObserver' in window) {
+    const sections = sectionLinks
+      .map((link) => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    const spyObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = `#${entry.target.id}`;
+            sectionLinks.forEach((link) => {
+              link.classList.toggle('active', link.getAttribute('href') === id);
+            });
+          }
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px' }
+    );
+
+    sections.forEach((sec) => spyObserver.observe(sec));
   }
 
   /* =========================================================
